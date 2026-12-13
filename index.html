@@ -14,7 +14,7 @@
 <meta property="og:image" content="images/logo-square.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Amiri:ital,wght@0,400;0,700;1,400&family=Poppins:wght@200;300;400&family=Tajawal:wght@200;300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600&family=Poppins:wght@200;300;400&display=swap" rel="stylesheet">
 <style>
 /* ---------- base ---------- */
 :root{
@@ -231,7 +231,165 @@ html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
   .rule{gap:14px}
   .rule .label{white-space:normal;text-align:center}
 }
-</style>
+
+/* ---------- work page ---------- */
+.wk-head{padding-block:clamp(34px,5vw,64px) 0}
+.wk-head .display{font-size:clamp(34px,5.2vw,70px);line-height:.99;text-transform:uppercase;
+  margin-block:16px 20px;letter-spacing:.005em}
+html[lang="ar"] .wk-head .display{text-transform:none;line-height:1.16}
+.wk-head .body{max-width:54ch;color:var(--muted)}
+.wk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2.2vw,30px)}
+.wk-card{display:block}
+.wk-thumb{aspect-ratio:4/5;overflow:hidden;background:var(--paper2)}
+.wk-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease)}
+.wk-card:hover .wk-thumb img{transform:scale(1.035)}
+.wk-card h2{font-family:var(--serif);font-size:clamp(17px,1.5vw,21px);margin-block:14px 7px;line-height:1.3}
+.wk-card:hover h2{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.wk-meta{display:flex;flex-wrap:wrap;align-items:center;gap:9px;color:var(--muted);
+  font-size:10px;letter-spacing:.2em;text-transform:uppercase;line-height:1.6}
+html[lang="ar"] .wk-meta{letter-spacing:0;font-size:12px}
+.wk-meta i{width:16px;height:1px;background:var(--line);display:inline-block}
+.wk-msg{color:var(--muted);max-width:52ch;padding-block:24px}
+.wk-one{padding-block-start:clamp(30px,4vw,54px)}
+.wk-back{display:inline-block;margin-block-end:clamp(18px,2.4vw,30px);color:var(--muted)}
+.wk-back:hover{color:var(--ink)}
+.wk-one h1{font-size:clamp(28px,4.2vw,58px);line-height:1.04;margin-block:0 12px}
+.wk-photos{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(8px,1.1vw,14px);
+  margin-block-start:clamp(26px,3.4vw,44px)}
+.wk-photos button{padding:0;border:0;background:var(--paper2);display:block;aspect-ratio:4/5;overflow:hidden;cursor:zoom-in;width:100%}
+.wk-photos img{width:100%;height:100%;object-fit:cover;transition:opacity .45s var(--ease)}
+.wk-photos button:hover img{opacity:.86}
+.wk-ctasec{padding-block:0 clamp(46px,6vw,88px)}
+.wk-cta{border-block-start:1px solid var(--line);padding-block:clamp(24px,3vw,38px);
+  display:flex;align-items:center;gap:clamp(16px,3vw,36px);flex-wrap:wrap}
+.wk-cta .body{color:var(--muted)}
+.lb{position:fixed;inset:0;background:#0a0a0a;z-index:120;display:flex;align-items:center;justify-content:center}
+.lb[hidden]{display:none}
+.lb img{max-width:94vw;max-height:86vh;object-fit:contain}
+.lb button{position:absolute;color:#fff;padding:16px;font-size:30px;line-height:1;opacity:.75}
+.lb button:hover{opacity:1}
+.lb-x{top:8px;inset-inline-end:10px}
+.lb-p{inset-inline-start:6px;top:50%;transform:translateY(-50%)}
+.lb-n{inset-inline-end:6px;top:50%;transform:translateY(-50%)}
+.lb-c{bottom:14px;inset-inline-start:50%;transform:translateX(-50%);color:#fff;opacity:.65}
+@media (max-width:1000px){
+  .wk-grid{grid-template-columns:1fr 1fr}
+  .wk-photos{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .wk-grid{gap:14px}
+  .wk-card h2{font-size:15px}
+}
+
+/* =====================================================================
+   type pass — Amiri 700 للعناوين + IBM Plex Sans Arabic للنصوص
+   ===================================================================== */
+html[lang="ar"]{--sans:'IBM Plex Sans Arabic',system-ui,'Segoe UI',sans-serif}
+html[lang="ar"] body{font-size:15.5px;line-height:1.9;font-weight:300}
+html[lang="ar"] .body{font-size:15.5px;line-height:1.9}
+html[lang="ar"] .display{font-weight:700;line-height:1.34;letter-spacing:0}
+html[lang="ar"] .label{font-weight:500;font-size:11.5px}
+html[lang="ar"] .wk-meta{font-size:12px}
+html[lang="ar"] #menu a{font-weight:700;line-height:1.4}
+
+/* =====================================================================
+   menu overlay
+   ===================================================================== */
+#menu{overflow-y:auto}
+#menu nav{gap:0}
+#menu a{position:relative;display:inline-block;padding-block:6px;font-size:clamp(27px,4vw,48px)}
+#menu a::after{content:'';position:absolute;inset-inline-start:0;inset-block-end:1px;height:1px;width:0;
+  background:currentColor;transition:width .4s var(--ease)}
+#menu a:hover::after,#menu a:focus-visible::after{width:100%}
+#menu a:focus-visible{outline:1px solid var(--ink);outline-offset:6px}
+.menu-foot{margin-block-start:40px;padding-block-start:20px;border-block-start:1px solid var(--line);
+  flex-direction:column;align-items:flex-start;gap:10px;width:min(100%,340px)}
+.menu-foot .label{color:var(--ink);letter-spacing:0}
+#menu .menu-foot a{font-size:13.5px;font-weight:400;text-transform:none;letter-spacing:0;line-height:1.7;padding-block:2px}
+#menu .menu-foot a::after{display:none}
+#menu .menu-foot a:hover{color:var(--brand)}
+.menu-foot .num{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+@media(max-height:640px){#menu{justify-content:flex-start;padding-block-start:88px}}
+
+/* =====================================================================
+   views
+   ===================================================================== */
+.view[hidden]{display:none}
+#view-home,#view-work,#view-presets,#view-courses{display:block}
+#view-home[hidden],#view-work[hidden],#view-presets[hidden],#view-courses[hidden]{display:none}
+
+/* =====================================================================
+   presets
+   ===================================================================== */
+.pr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,34px)}
+.pr-card{display:flex;flex-direction:column}
+.pr-thumb{aspect-ratio:3/2;overflow:hidden;background:var(--paper2)}
+.pr-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.pr-card:hover .pr-thumb img{transform:scale(1.04)}
+.pr-card h2{font-family:var(--serif);font-weight:400;font-size:clamp(19px,1.8vw,25px);margin-block-start:16px;line-height:1.32}
+.pr-card p{font-size:14.5px;line-height:1.75;color:var(--muted);margin-block:8px 18px;max-width:42ch}
+html[lang="ar"] .pr-card p{font-size:15px;line-height:1.85}
+.pr-card .btn{margin-block-start:auto;align-self:flex-start}
+
+/* =====================================================================
+   courses
+   ===================================================================== */
+.cs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(20px,3vw,44px)}
+.cs-card{display:flex;flex-direction:column;cursor:pointer}
+.cs-thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--paper2)}
+.cs-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.cs-card:hover .cs-thumb img{transform:scale(1.03)}
+.cs-dur{position:absolute;inset-block-end:12px;inset-inline-start:12px;background:rgba(20,19,19,.74);
+  color:#fff;font-size:11px;line-height:1;padding:6px 9px;letter-spacing:.02em}
+.cs-card h2{font-family:var(--serif);font-weight:400;font-size:clamp(19px,2vw,27px);margin-block-start:16px;line-height:1.3}
+html[lang="ar"] .cs-card h2{font-weight:700}
+.cs-card p{font-size:14.5px;line-height:1.75;color:var(--muted);margin-block-start:8px;max-width:46ch}
+html[lang="ar"] .cs-card p{font-size:15px;line-height:1.85}
+.cs-play{position:absolute;inset-block-start:14px;inset-inline-end:14px;width:42px;height:42px;border-radius:50%;
+  background:rgba(239,237,229,.92);display:grid;place-items:center}
+.cs-play svg{width:15px;height:15px;margin-inline-start:2px}
+
+/* course view */
+.cs-player{position:relative;aspect-ratio:16/9;background:#141313;margin-block-start:clamp(22px,3vw,36px)}
+.cs-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.cs-ph{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;background:#141313}
+.cs-ph::before{content:'';position:absolute;inset:0;background:
+  radial-gradient(120% 120% at 50% 0%,rgba(223,0,19,.10),transparent 60%)}
+.cs-ph div{position:relative;color:#EFEDE5}
+.cs-ph b{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(18px,2vw,24px);margin-block-end:8px}
+html[lang="ar"] .cs-ph b{font-weight:700}
+.cs-ph span{font-size:12px;opacity:.72;letter-spacing:.04em}
+.cs-desc{max-width:62ch;margin-block-start:26px}
+.cs-action{margin-block-start:26px}
+
+/* =====================================================================
+   responsive
+   ===================================================================== */
+@media(max-width:900px){
+  .pr-grid{grid-template-columns:repeat(2,1fr)}
+  .cs-grid{grid-template-columns:1fr}
+}
+@media(max-width:600px){
+  .pr-grid{grid-template-columns:1fr;gap:30px}
+  .wk-grid{grid-template-columns:1fr;gap:26px}
+  .wk-card h2{font-size:19px}
+  .wk-cta{flex-direction:column;align-items:flex-start;gap:16px}
+  .wk-cta .btn{width:100%}
+}
+
+/* =====================================================================
+   config error panel — shows if the settings block has a typo
+   ===================================================================== */
+#cfgErr{position:fixed;inset:0;z-index:9999;background:#EFEDE5;color:#141313;
+  display:flex;align-items:center;justify-content:center;padding:24px;overflow:auto}
+#cfgErr .box{max-width:620px;width:100%;border:1px solid #D6D0C2;background:#fff;padding:clamp(22px,4vw,40px)}
+#cfgErr .k{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#DF0013}
+#cfgErr h2{font-family:'Amiri',Georgia,serif;font-weight:700;font-size:clamp(22px,3.4vw,30px);margin:10px 0 6px;line-height:1.3}
+#cfgErr p{font-size:15px;line-height:1.85;margin:0 0 12px}
+#cfgErr code{display:block;background:#E7E3D8;padding:10px 12px;font-family:'Courier New',monospace;
+  font-size:12.5px;direction:ltr;text-align:left;white-space:pre-wrap;margin:12px 0}
+#cfgErr .small{font-size:13px;color:#6E675C}
+</style></style>
 </head>
 <body>
 
@@ -252,17 +410,20 @@ html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
   <nav>
     <a href="#hero" data-k="mHome">الرئيسية</a>
     <a href="#story" data-k="mServices">الخدمات</a>
-    <a href="#gallery" data-k="mWork">الأعمال</a>
+    <a href="#work" data-k="mWork">الأعمال</a>
+    <a href="#presets" data-k="mPresets">البريستات</a>
+    <a href="#courses" data-k="mCourses">الكورسات</a>
     <a href="#about" data-k="mAbout">تعرف عليّ</a>
     <a href="#cta" data-k="mContact">تواصل</a>
   </nav>
   <div class="menu-foot">
-    <a class="label" href="https://wa.me/201002045017" data-wa>واتساب · +20 100 204 5017</a>
+    <a class="label" href="https://wa.me/201002045017" data-wa>واتساب · <span class="num">+20 100 204 5017</span></a>
     <a class="label" href="https://instagram.com/mrretouchstudio" target="_blank" rel="noopener">Instagram · @mrretouchstudio</a>
   </div>
 </div>
 
 <main id="top">
+<div id="view-home">
 
   <!-- 1 · hero -->
   <section class="hero" id="hero">
@@ -326,10 +487,11 @@ html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
   <section class="sec" id="gallery">
     <div class="wrap">
       <div class="gallery rv">
-        <img class="g-side" src="images/work-wedding.jpg" alt="">
-        <img class="g-mid" src="images/work-fashion.jpg" alt="">
-        <img class="g-side" src="images/work-product.jpg" alt="">
+        <a href="#work"><img class="g-side" src="images/work-wedding.jpg" alt=""></a>
+        <a href="#work"><img class="g-mid" src="images/work-fashion.jpg" alt=""></a>
+        <a href="#work"><img class="g-side" src="images/work-product.jpg" alt=""></a>
       </div>
+      <p class="g-all"><a class="label" href="#work" data-k="gAll">كل الجلسات &larr;</a></p>
     </div>
   </section>
 
@@ -388,6 +550,123 @@ html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
       </div>
     </div>
   </section>
+</div>
+<!-- ============ الأعمال ============ -->
+<div id="view-work" class="view" hidden>
+
+  <section class="wk-head" id="wkHead">
+    <div class="wrap">
+      <span class="label" data-k="wkLb">الأعمال · جلسات</span>
+      <h1 class="display" data-k="wkH">كل جلسة<br>لوحدها</h1>
+      <p class="body" data-k="wkP">كل جلسة مع مصور ليها فولدر لوحدها وصورها كاملة. دوس على أي جلسة تشوفها كلها.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="wk-grid" id="workGrid"></div>
+      <p class="wk-msg" id="workMsg" hidden></p>
+    </div>
+  </section>
+
+  <section class="sec wk-one" id="workOne" hidden>
+    <div class="wrap">
+      <a class="wk-back label" id="wkBack" href="#work" data-k="wkBack">&larr; كل الجلسات</a>
+      <h1 class="display" id="oneTitle"></h1>
+      <p class="wk-meta" id="oneMeta"></p>
+      <div class="wk-photos" id="onePhotos"></div>
+    </div>
+  </section>
+
+  <section class="wk-ctasec">
+    <div class="wrap">
+      <div class="wk-cta">
+        <p class="body" data-k="wkCtaP">عايز شغل زي ده لصورك؟</p>
+        <a class="btn" href="https://wa.me/201002045017" data-wa data-k="wkCtaB">كلمني على واتساب</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ البريستات ============ -->
+<div id="view-presets" class="view" hidden>
+
+  <section class="wk-head">
+    <div class="wrap">
+      <span class="label" data-k="prLb">البريستات</span>
+      <h1 class="display" data-k="prH">بريستات<br>جاهزة</h1>
+      <p class="body" data-k="prP">بريستات عملتها على شغلي الحقيقي، مش على صور تجارب. كل واحد بيجي بخطوات مكتوبة، ولو عايز تعرف تفاصيله قبل ما تاخده، كلّمني على واتساب.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="pr-grid" id="prGrid"></div>
+      <p class="wk-msg" id="prMsg" hidden></p>
+    </div>
+  </section>
+
+  <section class="wk-ctasec">
+    <div class="wrap">
+      <div class="wk-cta">
+        <p class="body" data-k="prCtaP">محتاج بريست على مزاج شغلك؟</p>
+        <a class="btn" href="https://wa.me/201002045017" data-wa data-k="prCtaB">كلمني على واتساب</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ الكورسات ============ -->
+<div id="view-courses" class="view" hidden>
+
+  <section class="wk-head" id="csHead">
+    <div class="wrap">
+      <span class="label" data-k="csLb">الكورسات</span>
+      <h1 class="display" data-k="csH">اتعلم<br>الطريقة</h1>
+      <p class="body" data-k="csP">كورسات مسجّلة على شغلي، خطوة بخطوة. كل كورس بيشتغل من هنا على طول.</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="cs-grid" id="csGrid"></div>
+      <p class="wk-msg" id="csMsg" hidden></p>
+    </div>
+  </section>
+
+  <section class="sec wk-one" id="csOne" hidden>
+    <div class="wrap">
+      <a class="wk-back label" id="csBack" href="#courses" data-k="csBack">&larr; كل الكورسات</a>
+      <h1 class="display" id="csTitle"></h1>
+      <p class="wk-meta" id="csMeta"></p>
+      <div class="cs-player" id="csPlayer"></div>
+      <p class="body cs-desc" id="csDesc"></p>
+      <div class="cs-action" id="csAction"></div>
+    </div>
+  </section>
+
+  <section class="wk-ctasec">
+    <div class="wrap">
+      <div class="wk-cta">
+        <p class="body" data-k="csCtaP">عايز كورس على شغل معيّن؟</p>
+        <a class="btn" href="https://wa.me/201002045017" data-wa data-k="csCtaB">كلمني على واتساب</a>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- lightbox -->
+<div class="lb" id="lb" hidden>
+  <button class="lb-x" id="lbX" type="button" aria-label="قفل">&#215;</button>
+  <button class="lb-p" id="lbP" type="button" aria-label="السابق">&#8249;</button>
+  <img id="lbImg" alt="">
+  <button class="lb-n" id="lbN" type="button" aria-label="التالي">&#8250;</button>
+  <span class="lb-c label" id="lbC"></span>
+</div>
+
 </main>
 
 <!-- 9 · footer -->
@@ -402,7 +681,9 @@ html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
       <div>
         <h4 data-k="fc1">للعملاء</h4>
         <a href="#story" data-k="fc1a">الخدمات</a>
-        <a href="#gallery" data-k="fc1b">الأعمال</a>
+        <a href="#work" data-k="fc1b">الأعمال</a>
+        <a href="#presets" data-k="fc1b2">البريستات</a>
+        <a href="#courses" data-k="fc1b3">الكورسات</a>
         <a href="#cta" data-k="fc1c">اطلب عرض سعر</a>
       </div>
       <div>
@@ -425,11 +706,89 @@ html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
 </footer>
 
 <script>
+/* يقرا أي غلطة في بلوك الإعدادات ويوريها بشكل مقروء بدل صفحة بيضا */
+window.__MRERR = null;
+addEventListener('error', function(e){ if (!window.__MRERR) window.__MRERR = {msg:e.message, line:e.lineno}; });
+</script>
+
+<script>
+/* =====================================================================
+   إعدادات الموقع — عدّل هنا وبس
+   =====================================================================
+   الموقع كله في الملف ده. متلمسش أي حاجة تحت الكلمة "إعدادات الموقع"
+   غير الجلسات والبريستات والكورسات اللي جوه الأقواس دي.
+
+   القواعد اللي بتتكرر:
+   ١. كل سطر جلسة أو بريست أو كورس لوحده، وبين كل سطر والتاني فاصلة ,
+   ٢. مفيش فاصلة بعد آخر سطر في كل قايمة
+   ٣. لو نسيت فاصلة أو علامة تنصيص، الموقع نفسه هيقولك فيه إيه
+      والسطر رقم كام، مش هيبقى صفحة بيضا.
+
+   صور الجلسات: images/sessions/<folder>/1.jpg و2.jpg و3.jpg ...
+   صور البريستات: images/presets/   ·   صور الكورسات: images/courses/
+   ===================================================================== */
+
+window.MR_CONFIG = {
+
+  /* ---------- الجلسات (صفحة الأعمال) ---------- */
+  // كل سطر: title اسم المصور · folder الفولدر جوه images/sessions · date التاريخ · discipline (wedding أو fashion أو product)
+  sessions: [
+    { title: 'اسم المصور — جلسة ١', title_en: 'Photographer name — session 1', folder: 'session-01', date: '2026-11-20', discipline: 'wedding' },
+    { title: 'اسم المصور — جلسة ٢', title_en: 'Photographer name — session 2', folder: 'session-02', date: '2026-10-05', discipline: 'fashion' }
+  ],
+
+  /* ---------- البريستات ---------- */
+  // كل سطر: name الاسم · cover صورة الغلاف · desc سطر واحد عنه · payment_link (سيبه فاضي '' = الزر يفتح واتساب باسم البريست)
+  presets: [
+    { name: 'بريست — ويدينج ناعم', name_en: 'Soft wedding', cover: 'images/presets/preset-01.jpg', desc: 'بشرة ناعمة وألوان دافية، من غير ما تفقد التفاصيل.', desc_en: 'Soft skin and warm colour without losing detail.', payment_link: '' },
+    { name: 'بريست — فاشون بارد', name_en: 'Cool fashion', cover: 'images/presets/preset-02.jpg', desc: 'تباين أعلى ودرجات أبرد، مظبوط لصور الاستوديو.', desc_en: 'Higher contrast and cooler tones, made for studio work.', payment_link: '' }
+  ],
+
+  /* ---------- الكورسات ---------- */
+  // كل سطر: name الاسم · cover الغلاف · desc سطر واحد · duration المدة · video لينك يوتيوب (Unlisted) أو فيميو (سيبه فاضي '' = مكان الفيديو يبان بشكل مقصود) · payment_link (فاضي '' = واتساب)
+  courses: [
+    { name: 'كورس — تصحيح ألوان الأفراح', name_en: 'Wedding colour grading', cover: 'images/courses/course-01.jpg', desc: 'من ملف RAW لملف جاهز للطباعة، خطوة بخطوة.', desc_en: 'From the RAW file to a print-ready file, step by step.', duration: '٤٥ دقيقة', duration_en: '45 min', video: '', payment_link: '' },
+    { name: 'كورس — ريتوش البشرة', name_en: 'Skin retouching', cover: 'images/courses/course-02.jpg', desc: 'تنضيف البشرة من غير ما تبقى بلاستيك.', desc_en: 'Clean skin that still looks like skin.', duration: '٣٠ دقيقة', duration_en: '30 min', video: '', payment_link: '' }
+  ]
+
+};
+</script>
+
+<script>
 (function(){
+  'use strict';
+
+  var WA_NUM = '201002045017';
+
+  function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){
+    return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+  /* ---------- config guard ---------- */
+  function cfgFail(msg, line){
+    var d = document.createElement('div');
+    d.id = 'cfgErr';
+    d.innerHTML = '<div class="box">' +
+      '<span class="k">إعدادات الموقع</span>' +
+      '<h2>في غلطة في بلوك الإعدادات</h2>' +
+      '<p>الموقع مش هيشتغل غير لما تتصلح. الغلطة غالبًا فاصلة ناقصة بين سطرين، أو علامة تنصيص مفتوحة أو زيادة.</p>' +
+      (line ? '<p class="small">المتصفح بيقول: السطر رقم <b>' + line + '</b> في ملف index.html.</p>' : '') +
+      (msg ? '<code>' + esc(msg) + '</code>' : '') +
+      '<p class="small">افتح index.html، ولاقي بلوك «إعدادات الموقع» تحت أول &lt;script&gt;، وصلّح السطر اللي فوق. لو مش عارف، ابعتهولي وأنا بصلحه.</p>' +
+      '<p class="small" dir="ltr" style="text-align:left">There is a mistake in the settings block of index.html. Fix the comma or quote on the line shown above and reload.</p>' +
+      '</div>';
+    document.body.appendChild(d);
+  }
+
+  var ERR = window.__MRERR;
+  if (ERR || !window.MR_CONFIG){ cfgFail(ERR && ERR.msg, ERR && ERR.line); return; }
+  var CFG = window.MR_CONFIG;
+
+  /* ---------- text ---------- */
   var T = {
     ar: {},
     en: {
-      mHome:'Home', mServices:'Services', mWork:'Work', mAbout:'About', mContact:'Contact',
+      mHome:'Home', mServices:'Services', mWork:'Work', mPresets:'Presets', mCourses:'Courses', mAbout:'About', mContact:'Contact',
+      gAll:'All sessions &rarr;',
       heroKick:'Retouching and colour for wedding, fashion and product photography<br>Based in Egypt, working everywhere',
       apH:'Colour that holds.<br>Detail that stays.',
       apP:'Fourteen years of wedding, fashion and product retouching taught me the work is not a filter. It is keeping skin skin, colour consistent from the first frame of the album to the last, and files clean enough to print. I work with photographers in Egypt, Saudi Arabia and the US.',
@@ -453,47 +812,389 @@ html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
       ctaLb:'Send me the frame count and the kind of work, and I will come back with a quote.',
       ctaBtn:'Message me on WhatsApp',
       ftWord:'MR<br>RETOUCH', ftSub:'Retouching &amp; colour', ftSmall:'Wedding, fashion and product retoucher · Egypt',
-      fc1:'For clients', fc1a:'Services', fc1b:'Work', fc1c:'Ask for a quote',
+      fc1:'For clients', fc1a:'Services', fc1b:'Work', fc1b2:'Presets', fc1b3:'Courses', fc1c:'Ask for a quote',
       fc2:'About', fc2a:'Profile', fc2b:'Contact',
-      fc3:'Follow', bar:'&copy; Mr.retouch 2026 · All rights reserved'
+      fc3:'Follow', bar:'&copy; Mr.retouch 2026 · All rights reserved',
+      wkLb:'Work · Sessions',
+      wkH:'Every session<br>on its own',
+      wkP:'Each session with a photographer has its own folder and its full gallery. Open any session to see it all.',
+      wkBack:'&larr; All sessions',
+      wkCtaP:'Want work like this on your images?',
+      wkCtaB:'Message me on WhatsApp',
+      prLb:'Presets',
+      prH:'Ready presets',
+      prP:'Presets built on real work, not on test images. Each one comes with written steps, and if you want to know more before you take it, message me on WhatsApp.',
+      prCtaP:'Need a preset built around your own work?',
+      prCtaB:'Message me on WhatsApp',
+      csLb:'Courses',
+      csH:'Learn<br>the method',
+      csP:'Recorded courses on my own work, step by step. Each course plays right here.',
+      csBack:'&larr; All courses',
+      csCtaP:'Want a course on a specific kind of work?',
+      csCtaB:'Message me on WhatsApp'
     }
   };
+  var RT = {
+    ar: {
+      noSessions:'مفيش جلسات لسه.',
+      missing:'الجلسة دي ملهاش صور لسه.',
+      noPresets:'مفيش بريستات لسه.',
+      noCourses:'مفيش كورسات لسه.',
+      buy:'اشتري', buyWa:'اشتري على واتساب', open:'افتح الكورس',
+      soon:'الفيديو لسه مش مرفوع', soonSub:'هيتضاف هنا أول ما يجهز',
+      dur:'المدة', course:'كورس', session:'جلسة',
+      badEntry:'فيه سطر ناقص بياناته في الإعدادات ومش ظاهر.',
+      preset:'بريست', courseWord:'كورس'
+    },
+    en: {
+      noSessions:'No sessions yet.',
+      missing:'This session has no photos yet.',
+      noPresets:'No presets yet.',
+      noCourses:'No courses yet.',
+      buy:'Buy', buyWa:'Buy on WhatsApp', open:'Open course',
+      soon:'The video is not up yet', soonSub:'It will appear here as soon as it is ready',
+      dur:'Duration', course:'Course', session:'Session',
+      badEntry:'One entry in the settings is missing data and is not shown.',
+      preset:'preset', courseWord:'course'
+    }
+  };
+  function t(k){ return (RT[lang] && RT[lang][k]) || RT.ar[k] || k; }
+
   var WA = {
     ar:'مرحبًا، شفت الموقع وحابب أعرف تفاصيل الشغل والأسعار.',
     en:'Hi, I saw the site and I would like to know more about your work and rates.'
   };
+
   var nodes = document.querySelectorAll('[data-k]');
   var arText = {};
   nodes.forEach(function(n){ arText[n.getAttribute('data-k')] = n.innerHTML; });
   T.ar = arText;
 
-  function apply(lang){
-    document.documentElement.lang = lang;
-    document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
-    var dict = T[lang] || T.ar;
+  var lang = 'ar';
+  var VIEW = 'home';
+
+  /* ---------- helpers ---------- */
+  function pick(o, base){
+    if (lang === 'en' && o[base + '_en']) return o[base + '_en'];
+    return o[base] == null ? '' : o[base];
+  }
+  function wa(msg){ return 'https://wa.me/' + WA_NUM + '?text=' + encodeURIComponent(msg); }
+  function disc(s){
+    var map = { wedding:{ar:'أفراح', en:'Weddings'}, fashion:{ar:'فاشون', en:'Fashion'}, product:{ar:'بروداكت', en:'Product'} };
+    var d = map[String(s || '').toLowerCase()];
+    return d ? d[lang] : (s || '');
+  }
+  function fmtDate(d){
+    if (!d) return '';
+    var dt = new Date(String(d) + 'T00:00:00');
+    if (isNaN(dt.getTime())) return String(d);
+    try {
+      return dt.toLocaleDateString(lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB', {day:'numeric', month:'long', year:'numeric'});
+    } catch(e){ return String(d); }
+  }
+  function count(n){
+    var p = lang === 'ar' ? ['صورة','صور'] : ['photo','photos'];
+    return n + ' ' + (n === 1 ? p[0] : p[1]);
+  }
+  function metaBits(o, n){
+    var out = [], d = fmtDate(o.date);
+    if (d) out.push(esc(d));
+    var g = disc(o.discipline); if (g) out.push(esc(g));
+    if (n) out.push(esc(count(n)));
+    return out.join(' <i></i> ');
+  }
+
+  /* ---------- work ---------- */
+  var workGrid = document.getElementById('workGrid'),
+      workMsg = document.getElementById('workMsg'),
+      workOne = document.getElementById('workOne'),
+      wkHead = document.getElementById('wkHead');
+
+  function probe(folder, cb){
+    var out = [], i = 1;
+    (function next(){
+      if (i > 80) return cb(out);
+      var im = new Image();
+      im.onload = function(){ out.push(i + '.jpg'); i++; next(); };
+      im.onerror = function(){ cb(out); };
+      im.src = 'images/sessions/' + encodeURIComponent(folder) + '/' + i + '.jpg';
+    })();
+  }
+  function filesOf(s, cb){
+    if (s.photos && s.photos.length) return cb(s.photos.slice());
+    probe(s.folder, cb);
+  }
+
+  function renderWorkList(){
+    wkHead.hidden = false; workOne.hidden = true;
+    workGrid.innerHTML = '';
+    var all = CFG.sessions || [];
+    var list = all.filter(function(s){ return s && s.folder; });
+    var bad = all.length - list.length;
+    if (!list.length){
+      workGrid.hidden = true; workMsg.hidden = false; workMsg.textContent = t('noSessions');
+      return;
+    }
+    list.sort(function(a, b){
+      var da = a.date ? Date.parse(a.date) : 0, db = b.date ? Date.parse(b.date) : 0;
+      return (db || 0) - (da || 0);
+    });
+    workGrid.hidden = false;
+    workMsg.hidden = !bad;
+    if (bad) workMsg.textContent = t('badEntry');
+    list.forEach(function(s){
+      filesOf(s, function(files){
+        var cover = s.cover || files[0] || '1.jpg';
+        var a = document.createElement('a');
+        a.className = 'wk-card';
+        a.href = '#work/' + encodeURIComponent(s.folder);
+        a.innerHTML =
+          '<div class="wk-thumb"><img src="images/sessions/' + encodeURIComponent(s.folder) + '/' +
+            encodeURIComponent(cover) + '" alt="' + esc(pick(s,'title')) + '" loading="lazy"></div>' +
+          '<h2>' + esc(pick(s,'title')) + '</h2>' +
+          '<p class="wk-meta">' + metaBits(s, files.length) + '</p>';
+        workGrid.appendChild(a);
+      });
+    });
+  }
+
+  function renderSession(folder){
+    var list = (CFG.sessions || []).filter(function(s){ return s && s.folder; });
+    var s = null;
+    for (var i = 0; i < list.length; i++) if (list[i].folder === folder) s = list[i];
+    if (!s){ renderWorkList(); workGrid.hidden = true; workMsg.hidden = false; workMsg.textContent = t('noSessions'); return; }
+    wkHead.hidden = true; workGrid.hidden = true; workMsg.hidden = true; workOne.hidden = false;
+    var name = pick(s, 'title');
+    document.getElementById('oneTitle').textContent = name;
+    document.title = name + ' | Mr.retouch';
+    var box = document.getElementById('onePhotos');
+    box.innerHTML = '';
+    filesOf(s, function(files){
+      document.getElementById('oneMeta').innerHTML = metaBits(s, files.length);
+      if (!files.length){
+        box.innerHTML = '<p class="wk-msg">' + esc(t('missing')) + '</p>';
+        return;
+      }
+      files.forEach(function(f, i){
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.setAttribute('aria-label', f);
+        b.innerHTML = '<img src="images/sessions/' + encodeURIComponent(s.folder) + '/' +
+          encodeURIComponent(f) + '" alt="' + esc(name) + ' ' + (i + 1) + '" loading="lazy">';
+        b.addEventListener('click', function(){ openLb(s.folder, files, i); });
+        box.appendChild(b);
+      });
+    });
+  }
+
+  /* ---------- lightbox ---------- */
+  var lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg'),
+      lbC = document.getElementById('lbC'), cur = {folder:'', files:[], i:0};
+  function showPhoto(i){
+    cur.i = (i + cur.files.length) % cur.files.length;
+    lbImg.src = 'images/sessions/' + encodeURIComponent(cur.folder) + '/' + encodeURIComponent(cur.files[cur.i]);
+    lbC.textContent = (cur.i + 1) + ' / ' + cur.files.length;
+  }
+  function openLb(folder, files, i){
+    cur = {folder:folder, files:files, i:i};
+    lb.hidden = false; document.body.style.overflow = 'hidden';
+    showPhoto(i);
+  }
+  function closeLb(){ lb.hidden = true; document.body.style.overflow = ''; }
+  document.getElementById('lbX').addEventListener('click', closeLb);
+  document.getElementById('lbP').addEventListener('click', function(){ showPhoto(cur.i - 1); });
+  document.getElementById('lbN').addEventListener('click', function(){ showPhoto(cur.i + 1); });
+  lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+  addEventListener('keydown', function(e){
+    if (lb.hidden) return;
+    if (e.key === 'Escape') closeLb();
+    if (e.key === 'ArrowRight') showPhoto(cur.i + 1);
+    if (e.key === 'ArrowLeft') showPhoto(cur.i - 1);
+  });
+
+  /* ---------- presets ---------- */
+  var prGrid = document.getElementById('prGrid'), prMsg = document.getElementById('prMsg');
+
+  function buyButton(item, kindWord){
+    var name = pick(item, 'name');
+    var label = item.payment_link ? t('buy') : t('buyWa');
+    var href = item.payment_link ? item.payment_link
+      : wa((lang === 'en' ? 'Hi, I would like the ' + kindWord + ': ' : 'مرحبًا، عايز ' + kindWord + ': ') + name);
+    return '<a class="btn" href="' + esc(href) + '" target="_blank" rel="noopener">' + esc(label) + '</a>';
+  }
+
+  function renderPresets(){
+    prGrid.innerHTML = '';
+    var all = CFG.presets || [];
+    var list = all.filter(function(p){ return p && p.name; });
+    if (!list.length){
+      prGrid.hidden = true; prMsg.hidden = false; prMsg.textContent = t('noPresets'); return;
+    }
+    prGrid.hidden = false;
+    prMsg.hidden = (all.length === list.length);
+    if (!prMsg.hidden) prMsg.textContent = t('badEntry');
+    list.forEach(function(p){
+      var card = document.createElement('div');
+      card.className = 'pr-card';
+      card.innerHTML =
+        '<div class="pr-thumb"><img src="' + esc(p.cover || '') + '" alt="' + esc(pick(p,'name')) + '" loading="lazy"></div>' +
+        '<h2>' + esc(pick(p,'name')) + '</h2>' +
+        '<p>' + esc(pick(p,'desc')) + '</p>' +
+        buyButton(p, t('preset'));
+      prGrid.appendChild(card);
+    });
+  }
+
+  /* ---------- courses ---------- */
+  var csGrid = document.getElementById('csGrid'), csMsg = document.getElementById('csMsg'),
+      csOne = document.getElementById('csOne'), csHead = document.getElementById('csHead');
+
+  function embed(url){
+    var m;
+    if ((m = String(url).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([\w-]{6,})/)))
+      return 'https://www.youtube.com/embed/' + m[1] + '?rel=0';
+    if ((m = String(url).match(/vimeo\.com\/(?:video\/)?(\d+)/)))
+      return 'https://player.vimeo.com/video/' + m[1];
+    return url;
+  }
+
+  function renderCourses(){
+    csHead.hidden = false; csOne.hidden = true;
+    csGrid.innerHTML = '';
+    var all = CFG.courses || [];
+    var list = all.filter(function(c){ return c && c.name; });
+    if (!list.length){
+      csGrid.hidden = true; csMsg.hidden = false; csMsg.textContent = t('noCourses'); return;
+    }
+    csGrid.hidden = false;
+    csMsg.hidden = (all.length === list.length);
+    if (!csMsg.hidden) csMsg.textContent = t('badEntry');
+    list.forEach(function(c, i){
+      var a = document.createElement('a');
+      a.className = 'cs-card';
+      a.href = '#courses/' + i;
+      a.innerHTML =
+        '<div class="cs-thumb">' +
+          '<img src="' + esc(c.cover || '') + '" alt="' + esc(pick(c,'name')) + '" loading="lazy">' +
+          (c.duration ? '<span class="cs-dur">' + esc(pick(c,'duration')) + '</span>' : '') +
+          '<span class="cs-play" aria-hidden="true"><svg viewBox="0 0 12 14"><path d="M0 0l12 7-12 7z" fill="#141313"/></svg></span>' +
+        '</div>' +
+        '<h2>' + esc(pick(c,'name')) + '</h2>' +
+        '<p>' + esc(pick(c,'desc')) + '</p>';
+      csGrid.appendChild(a);
+    });
+  }
+
+  function renderCourse(i){
+    var list = (CFG.courses || []).filter(function(c){ return c && c.name; });
+    var c = list[i];
+    if (!c){ renderCourses(); return; }
+    csHead.hidden = true; csGrid.hidden = true; csMsg.hidden = true; csOne.hidden = false;
+    var name = pick(c, 'name');
+    document.getElementById('csTitle').textContent = name;
+    document.title = name + ' | Mr.retouch';
+    var meta = [];
+    if (c.duration) meta.push(esc(t('dur') + ': ' + pick(c,'duration')));
+    meta.push(esc(t('course')));
+    document.getElementById('csMeta').innerHTML = meta.join(' <i></i> ');
+    var player = document.getElementById('csPlayer');
+    if (c.video){
+      player.innerHTML = '<iframe src="' + esc(embed(c.video)) + '" title="' + esc(name) +
+        '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+    } else {
+      player.innerHTML = '<div class="cs-ph"><div>' +
+        '<svg viewBox="0 0 12 14" width="26" height="30" aria-hidden="true" style="margin-block-end:16px"><path d="M0 0l12 7-12 7z" fill="#EFEDE5" opacity=".5"/></svg>' +
+        '<b>' + esc(t('soon')) + '</b><span>' + esc(t('soonSub')) + '</span></div></div>';
+    }
+    document.getElementById('csDesc').textContent = pick(c, 'desc');
+    document.getElementById('csAction').innerHTML = buyButton(c, t('courseWord'));
+  }
+
+  /* ---------- router ---------- */
+  var views = {
+    home: document.getElementById('view-home'),
+    work: document.getElementById('view-work'),
+    presets: document.getElementById('view-presets'),
+    courses: document.getElementById('view-courses')
+  };
+
+  function showView(name){
+    for (var k in views) views[k].hidden = (k !== name);
+    VIEW = name;
+  }
+
+  function renderCurrent(){
+    if (VIEW === 'work') route(true);
+    else if (VIEW === 'presets') renderPresets();
+    else if (VIEW === 'courses') route(true);
+    else document.title = (lang === 'ar') ? HOME_TITLE_AR : HOME_TITLE_EN;
+  }
+
+  var HOME_TITLE_AR = 'Mr.retouch | ريتوش وتصحيح ألوان لصور الأفراح والفاشون والبروداكت';
+  var HOME_TITLE_EN = 'Mr.retouch | Wedding, fashion and product retouching';
+
+  function route(noScroll){
+    var raw = (location.hash || '').replace(/^#\/?/, '');
+    var bits = raw.split('/');
+    var head = bits[0] || '';
+    var arg = bits.length > 1 ? decodeURIComponent(bits.slice(1).join('/')) : '';
+
+    if (head === 'work'){
+      showView('work');
+      document.title = 'Mr.retouch | ' + (lang === 'ar' ? 'الأعمال' : 'Work');
+      if (arg) renderSession(arg); else renderWorkList();
+      if (!noScroll) window.scrollTo(0, 0);
+    } else if (head === 'presets'){
+      showView('presets');
+      document.title = 'Mr.retouch | ' + (lang === 'ar' ? 'البريستات' : 'Presets');
+      renderPresets();
+      if (!noScroll) window.scrollTo(0, 0);
+    } else if (head === 'courses'){
+      showView('courses');
+      document.title = 'Mr.retouch | ' + (lang === 'ar' ? 'الكورسات' : 'Courses');
+      if (arg !== '' && !isNaN(Number(arg))) renderCourse(Number(arg)); else renderCourses();
+      if (!noScroll) window.scrollTo(0, 0);
+    } else {
+      showView('home');
+      document.title = (lang === 'ar') ? HOME_TITLE_AR : HOME_TITLE_EN;
+      if (head){
+        var el = document.getElementById(head);
+        if (el){ if (!noScroll) el.scrollIntoView({behavior:'smooth', block:'start'}); return; }
+      }
+      if (!noScroll) window.scrollTo(0, 0);
+    }
+  }
+
+  /* ---------- language ---------- */
+  function apply(l){
+    lang = l;
+    document.documentElement.lang = l;
+    document.documentElement.dir = (l === 'ar') ? 'rtl' : 'ltr';
+    var dict = T[l] || T.ar;
     nodes.forEach(function(n){
       var k = n.getAttribute('data-k');
       if (dict[k] != null) n.innerHTML = dict[k];
     });
-    var lb = document.getElementById('langBtn');
-    lb.textContent = (lang === 'ar') ? 'EN' : 'عربي';
+    var btn = document.getElementById('langBtn');
+    if (btn) btn.textContent = (l === 'ar') ? 'EN' : 'عربي';
     document.querySelectorAll('a[data-wa]').forEach(function(a){
-      a.href = 'https://wa.me/201002045017?text=' + encodeURIComponent(WA[lang] || WA.ar);
+      a.href = wa(WA[l] || WA.ar);
       a.target = '_blank'; a.rel = 'noopener';
     });
-    try { localStorage.setItem('mr_lang', lang); } catch(e){}
+    try { localStorage.setItem('mr_lang', l); } catch(e){}
+    renderCurrent();
   }
 
   var saved = null;
   try { saved = localStorage.getItem('mr_lang'); } catch(e){}
   var param = new URLSearchParams(location.search).get('lang');
   var start = param || saved || 'ar';
-  apply(start);
+
   document.getElementById('langBtn').addEventListener('click', function(){
     apply(document.documentElement.lang === 'ar' ? 'en' : 'ar');
   });
 
-  // menu
+  /* ---------- menu / header / reveal ---------- */
   var body = document.body;
   document.getElementById('menuBtn').addEventListener('click', function(){
     var open = body.classList.toggle('nav-open');
@@ -504,20 +1205,25 @@ html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
     a.addEventListener('click', function(){ body.classList.remove('nav-open'); body.style.overflow=''; });
   });
 
-  // header border on scroll
   var hdr = document.getElementById('hdr');
-  addEventListener('scroll', function(){
-    hdr.classList.toggle('scrolled', scrollY > 40);
-  }, {passive:true});
+  addEventListener('scroll', function(){ hdr.classList.toggle('scrolled', scrollY > 40); }, {passive:true});
 
-  // reveal
   if ('IntersectionObserver' in window) {
     var io = new IntersectionObserver(function(es){
-      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
     }, {rootMargin:'0px 0px -8% 0px'});
     document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
   } else {
     document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* ---------- go ---------- */
+  try {
+    apply(start);
+    route();
+    addEventListener('hashchange', function(){ route(); });
+  } catch(e){
+    cfgFail(e && e.message, '');
   }
 })();
 </script>
