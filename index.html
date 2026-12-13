@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr.retouch | ريتوش وتصحيح ألوان لصور الأفراح والفاشون والبروداكت</title>
+<meta name="description" content="ريتوش وتصحيح ألوان لصور الأفراح والفاشون والبروداكت. أربعتاشر سنة خبرة، ستايل واحد ثابت، وتسليم في الميعاد.">
+<meta name="theme-color" content="#EFEDE5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mr.retouch | Wedding · Fashion · Product Retouching">
+<meta property="og:description" content="Retouching and colour for wedding, fashion and product photography. Fourteen years, one consistent look, delivered on time.">
+<link rel="icon" type="image/png" href="images/logo-square.png">
+<link rel="apple-touch-icon" href="images/logo-square.png">
+<meta property="og:image" content="images/logo-square.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400..500&family=Amiri:ital,wght@0,400;0,700;1,400&family=Poppins:wght@200;300;400&family=Tajawal:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+/* ---------- base ---------- */
+:root{
+  --paper:#EFEDE5; --paper2:#E7E3D8; --ink:#141313; --muted:#6E675C;
+  --sage:#A5A492; --line:#D6D0C2; --white:#fff; --brand:#DF0013;
+  --serif:'Bodoni Moda',Georgia,'Times New Roman',serif;
+  --sans:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --track:.2em; --maxw:1320px; --edge:clamp(20px,4.2vw,60px);
+  --sec:clamp(64px,7.6vw,112px);
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+html[lang="ar"]{--serif:'Amiri',Georgia,serif; --sans:'Tajawal',system-ui,'Segoe UI',sans-serif; --track:0}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-weight:300;
+  font-size:15.5px;line-height:1.78;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html[lang="ar"] body{line-height:1.95;font-size:16px}
+img{max-width:100%;display:block;height:auto}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;font-family:var(--serif);font-weight:400}
+p{margin:0}
+button{font-family:inherit;color:inherit;background:none;border:0;cursor:pointer}
+::selection{background:#141313;color:#EFEDE5}
+.wrap{width:min(100% - (var(--edge)*2),var(--maxw));margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* section rhythm */
+.sec{padding-block:var(--sec)}
+
+/* type roles */
+.display{font-family:var(--serif);font-weight:400;line-height:1.2;letter-spacing:.005em}
+html[lang="en"] .display{text-transform:uppercase;letter-spacing:.01em}
+.label{font-size:10px;letter-spacing:var(--track);text-transform:uppercase;line-height:1.7;font-weight:400}
+html[lang="ar"] .label{font-size:11px;letter-spacing:0}
+.body{font-size:15px;line-height:1.85;color:var(--ink);font-weight:300}
+html[lang="ar"] .body{font-size:16px;line-height:1.95}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  background:var(--ink);color:var(--paper);font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  padding:18px 30px;line-height:1;font-weight:400;transition:background .35s var(--ease),color .35s var(--ease)}
+html[lang="ar"] .btn{font-size:12px;letter-spacing:0;padding:17px 30px}
+.btn:hover{background:var(--brand)}
+.btn.light{background:var(--paper);color:var(--ink)}
+.btn.light:hover{background:var(--brand);color:var(--paper)}
+
+/* ---------- header ---------- */
+#hdr{position:fixed;inset-block-start:0;inset-inline:0;z-index:60;height:61px;
+  background:var(--paper);display:flex;align-items:center;justify-content:space-between;
+  padding-inline:var(--edge);border-bottom:1px solid transparent;transition:border-color .3s}
+#hdr.scrolled{border-bottom-color:var(--line)}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:38px;height:auto}
+.brand b{font-family:var(--serif);font-weight:400;font-size:15px;letter-spacing:.14em;text-transform:uppercase;line-height:1}
+.hdr-end{display:flex;align-items:center;gap:18px}
+#langBtn{font-size:10px;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--line);
+  padding:7px 11px;line-height:1;transition:border-color .3s,color .3s}
+html[lang="ar"] #langBtn{font-size:12px;letter-spacing:0}
+#langBtn:hover{border-color:var(--ink)}
+#menuBtn{width:30px;height:20px;display:flex;flex-direction:column;justify-content:space-between;padding:0}
+#menuBtn span{display:block;height:1px;width:100%;background:var(--ink);transition:transform .3s var(--ease),opacity .2s}
+body.nav-open #menuBtn span:nth-child(1){transform:translateY(9px) rotate(45deg)}
+body.nav-open #menuBtn span:nth-child(2){opacity:0}
+body.nav-open #menuBtn span:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+
+/* menu overlay */
+#menu{position:fixed;inset:0;z-index:55;background:var(--paper);display:flex;flex-direction:column;
+  justify-content:center;padding:120px var(--edge) 60px;opacity:0;visibility:hidden;transition:opacity .45s var(--ease),visibility .45s}
+body.nav-open #menu{opacity:1;visibility:visible}
+#menu nav{display:flex;flex-direction:column;gap:6px}
+#menu a{font-family:var(--serif);font-size:clamp(30px,4.4vw,52px);line-height:1.35;transition:color .3s,opacity .3s}
+#menu a:hover{color:var(--brand)}
+.menu-foot{margin-block-start:48px;display:flex;flex-wrap:wrap;gap:26px;align-items:center}
+.menu-foot .label{color:var(--muted)}
+
+/* ---------- 1. hero ---------- */
+.hero{position:relative;height:calc(100svh - 61px);min-height:560px;overflow:hidden}
+.hero>img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,10,10,.18) 0%,rgba(10,10,10,0) 32%,rgba(10,10,10,.42) 100%)}
+.hero-foot{position:absolute;inset-inline:var(--edge);inset-block-end:26px;z-index:2;
+  display:flex;align-items:flex-end;justify-content:space-between;gap:24px;color:#fff}
+.hero-foot .label{color:#fff;max-width:340px;line-height:1.9}
+.socials{display:flex;align-items:center;gap:16px}
+.socials a{display:block;opacity:.92;transition:opacity .3s,transform .3s}
+.socials a:hover{opacity:1;transform:translateY(-2px)}
+.socials svg{width:15px;height:15px;fill:#fff;display:block}
+
+/* ---------- 2. approach ---------- */
+.approach{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(40px,6vw,96px);align-items:center}
+.approach h1{font-size:clamp(32px,4.55vw,65px)}
+.approach-side{max-width:473px}
+.approach-side .body{max-width:440px}
+.approach-side .btn{margin-block-start:30px}
+
+/* ---------- 3. story / collage ---------- */
+.story{padding-block-end:0}
+.collage{position:relative;height:clamp(520px,40vw,600px)}
+.collage figure{position:absolute;margin:0}
+.collage figure img{width:100%;height:100%;object-fit:cover}
+.collage figcaption{margin-block-start:10px}
+.c1{inset-inline-start:2%;inset-block-start:0;width:21%;height:44%}
+.c2{inset-inline-start:8%;inset-block-start:53%;width:18%;height:41%}
+.c3{inset-inline-start:33%;inset-block-start:0;width:20%;height:41%}
+.c4{inset-inline-start:66%;inset-block-start:0;width:19%;height:39%}
+.c5{inset-inline-start:61%;inset-block-start:44%;width:26%;height:46%}
+.collage-title{position:absolute;inset-inline-start:32%;inset-inline-end:40%;inset-block-start:57%;
+  transform:translateY(-50%);text-align:center;font-size:clamp(26px,3.1vw,46px);z-index:2;pointer-events:none}
+.rule{display:flex;align-items:center;gap:22px;margin-block-start:clamp(30px,4vw,54px)}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:var(--line)}
+.rule .label{color:var(--ink);white-space:nowrap}
+.trio{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-block:clamp(34px,4vw,54px) clamp(60px,7vw,104px);text-align:center}
+.trio .num{display:block;font-size:10px;letter-spacing:.2em;color:var(--muted);margin-block-end:14px}
+html[lang="ar"] .trio .num{letter-spacing:0;font-size:11px}
+.trio h3{font-size:clamp(20px,2.1vw,30px)}
+
+/* ---------- 4. testimonial band ---------- */
+.band{position:relative;overflow:hidden;min-height:clamp(520px,50vw,700px);display:flex;align-items:center;justify-content:center;text-align:center}
+.band>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(1)}
+.band::after{content:"";position:absolute;inset:0;background:rgba(10,10,10,.78)}
+.band-in{position:relative;z-index:2;color:#fff;padding:clamp(50px,7vw,90px) var(--edge);max-width:900px}
+.band blockquote{margin:0;font-family:var(--serif);font-style:italic;font-size:clamp(20px,2.4vw,34px);line-height:1.5}
+.band .body{color:#EDEAE2;max-width:560px;margin:26px auto 0;font-size:13px;line-height:1.85}
+html[lang="ar"] .band .body{font-size:14px}
+.band .sign{font-family:var(--serif);font-style:italic;font-size:20px;margin-block-start:22px}
+.arrows{display:flex;align-items:center;justify-content:center;gap:34px;margin-block-start:34px;color:#fff}
+.arrows svg{width:40px;height:10px;opacity:.9}
+
+/* ---------- 5. gallery ---------- */
+.gallery{display:grid;grid-template-columns:1fr 1.18fr 1fr;gap:clamp(10px,1.4vw,20px);align-items:center}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery .g-mid{aspect-ratio:4/4.6}
+.gallery .g-side{aspect-ratio:4/3.8}
+
+/* ---------- 6. about ---------- */
+.about{display:grid;grid-template-columns:.92fr 1.08fr;gap:clamp(34px,5.4vw,88px);align-items:center}
+.about-img{position:relative}
+.about-img img{width:100%;aspect-ratio:4/4.9;object-fit:cover}
+.sig{position:absolute;inset-block-end:16px;inset-inline-start:18px;font-family:var(--serif);font-style:italic;
+  font-size:22px;color:#fff;opacity:.92;text-shadow:0 1px 12px rgba(0,0,0,.45)}
+.about-side .label{color:var(--muted);display:block;max-width:330px}
+.about-side h2{font-size:clamp(24px,2.85vw,40px);margin-block:22px 20px}
+.about-side .body{max-width:470px}
+.about-side .btn{margin-block-start:28px}
+
+/* ---------- 7. feature ---------- */
+.feature{background:var(--paper)}
+.feature h2{text-align:center;font-size:clamp(26px,3.15vw,44px);margin-block-end:clamp(36px,4.6vw,64px)}
+.f3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2.4vw,34px);text-align:center}
+.f3 img{width:100%;aspect-ratio:4/4.4;object-fit:cover}
+.f3 h3{font-size:clamp(19px,1.9vw,27px);margin-block:20px 0}
+.f3 .hair{display:block;width:64px;height:1px;background:var(--line);margin:14px auto 14px}
+.f3 .label{color:var(--ink);display:block}
+
+/* ---------- 8. cta ---------- */
+.cta{position:relative;overflow:hidden;display:flex;align-items:center;min-height:clamp(520px,52vw,760px)}
+.cta>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cta::after{content:"";position:absolute;inset:0;background:rgba(10,11,10,.58)}
+.cta-in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(180px,270px) 1fr;gap:clamp(28px,4.6vw,76px);
+  align-items:center;width:min(100% - (var(--edge)*2),var(--maxw));margin-inline:auto;padding-block:clamp(56px,7vw,90px);color:#fff}
+.cta-thumb img{width:100%;aspect-ratio:4/4.7;object-fit:cover;filter:grayscale(1)}
+.cta-in h2{font-size:clamp(26px,3.35vw,46px);max-width:640px}
+.cta-in .label{display:block;margin-block:26px 30px;color:#EDEAE2;max-width:420px}
+.cta-in .btn{background:var(--paper);color:var(--ink)}
+.cta-in .btn:hover{background:var(--brand);color:var(--paper)}
+
+/* ---------- 9. footer ---------- */
+.ft{background:var(--sage);color:var(--ink)}
+.ft-in{display:grid;grid-template-columns:1.1fr 1.9fr;gap:clamp(30px,5vw,80px);
+  width:min(100% - (var(--edge)*2),var(--maxw));margin-inline:auto;padding-block:clamp(48px,6vw,76px)}
+.ft-word{font-family:var(--serif);font-size:clamp(38px,4.9vw,64px);line-height:.98}
+.ft-sub{font-family:var(--serif);font-style:italic;font-size:17px;margin-block-start:16px}
+.ft-small{font-size:12px;margin-block-start:10px;color:#2C2B26;opacity:.85}
+.ft-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ft-cols h4{font-family:var(--serif);font-size:clamp(17px,1.5vw,21px);margin-block-end:18px}
+.ft-cols a,.ft-cols p{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;line-height:2.1;opacity:.92}
+html[lang="ar"] .ft-cols a,html[lang="ar"] .ft-cols p{letter-spacing:0;font-size:13px}
+.ft-cols a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.ft-cols .socials{margin-block-start:8px;gap:14px}
+.ft-cols .socials svg{fill:var(--ink)}
+.ft-bar{background:var(--ink);color:#E9E6DE;text-align:center;padding:14px var(--edge);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+html[lang="ar"] .ft-bar{letter-spacing:0;font-size:11px}
+
+/* ---------- reveal ---------- */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .approach{grid-template-columns:1fr;gap:34px}
+  .about{grid-template-columns:1fr;gap:30px}
+  .about-img{max-width:520px}
+  .cta-in{grid-template-columns:1fr;gap:30px}
+  .cta-thumb{max-width:240px}
+  .cta-thumb img{max-width:220px}
+}
+@media (max-width:820px){
+  .collage{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .collage figure{position:static;width:auto!important;height:auto!important}
+  .collage figure img{aspect-ratio:4/5;height:auto}
+  .collage-title{position:static;transform:none;grid-column:1/-1;order:-1;margin-block-end:14px;text-align:start}
+  .trio{grid-template-columns:1fr;gap:26px;text-align:start}
+  .gallery{grid-template-columns:1fr;gap:14px}
+  .gallery .g-mid,.gallery .g-side{aspect-ratio:4/3.4}
+  .f3{grid-template-columns:1fr;gap:34px}
+  .ft-in{grid-template-columns:1fr;gap:36px}
+  .ft-cols{grid-template-columns:1fr 1fr}
+  .hero-foot{flex-direction:column;align-items:flex-start;gap:18px}
+  .hero-foot .label{max-width:100%}
+  .band .body{font-size:13px}
+}
+@media (max-width:560px){
+  .ft-cols{grid-template-columns:1fr}
+  .rule{gap:14px}
+  .rule .label{white-space:normal;text-align:center}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <a class="brand" href="#top" aria-label="Mr.retouch">
+    <img src="images/logo.png" alt="Mr.retouch">
+    <b>Mr.retouch</b>
+  </a>
+  <div class="hdr-end">
+    <button id="langBtn" type="button" aria-label="Switch language">EN</button>
+    <button id="menuBtn" type="button" aria-label="القائمة" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div id="menu">
+  <nav>
+    <a href="#hero" data-k="mHome">الرئيسية</a>
+    <a href="#story" data-k="mServices">الخدمات</a>
+    <a href="#gallery" data-k="mWork">الأعمال</a>
+    <a href="#about" data-k="mAbout">تعرف عليّ</a>
+    <a href="#cta" data-k="mContact">تواصل</a>
+  </nav>
+  <div class="menu-foot">
+    <a class="label" href="https://wa.me/201002045017" data-wa>واتساب · +20 100 204 5017</a>
+    <a class="label" href="https://instagram.com/mrretouchstudio" target="_blank" rel="noopener">Instagram · @mrretouchstudio</a>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- 1 · hero -->
+  <section class="hero" id="hero">
+    <img src="images/hero.jpg" alt="صورة من شغل Mr.retouch">
+    <div class="hero-foot">
+      <p class="label" data-k="heroKick">ريتوش وتصحيح ألوان لصور الأفراح والفاشون والبروداكت<br>من مصر لكل مكان</p>
+      <div class="socials">
+        <a href="mailto:hello@mrretouch.studio" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.3-.5 7.7 6.1L19.7 5H4.3ZM20 6.9l-7.4 5.9a1 1 0 0 1-1.2 0L4 6.9v11.6c0 .3.2.5.5.5h15c.3 0 .5-.2.5-.5V6.9Z"/></svg></a>
+        <a href="https://instagram.com/mrretouchstudio" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.1 0-3.5 0-4.8.1-1 .0-1.5.2-1.8.3-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.1.3-.3.8-.3 1.8-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c0 1 .2 1.5.3 1.8.2.5.4.8.7 1.1.3.3.6.5 1.1.7.3.1.8.3 1.8.3 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1 0 1.5-.2 1.8-.3.5-.2.8-.4 1.1-.7.3-.3.5-.6.7-1.1.1-.3.3-.8.3-1.8.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c0-1-.2-1.5-.3-1.8-.2-.5-.4-.8-.7-1.1-.3-.3-.6-.5-1.1-.7-.3-.1-.8-.3-1.8-.3-1.3-.1-1.7-.1-4.8-.1Zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Zm6.3-2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0Z"/></svg></a>
+        <a href="https://wa.me/201002045017" data-wa aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2Zm0 1.8a8.1 8.1 0 0 1 0 16.2 8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 0 1 12 3.8Zm-3 4c-.2 0-.5.1-.7.3-.3.3-.8.8-.8 1.8s.8 2 1 2.1c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3l-1.6-.8c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.2-.2-.2-.3-.2h-.4Z"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2 · approach -->
+  <section class="sec" id="approach">
+    <div class="wrap approach rv">
+      <h1 class="display" data-k="apH">ألوان مضبوطة<br>وتفاصيل نضيفة<br>على كل صورة<br>تسلّمها لعميلك</h1>
+      <div class="approach-side">
+        <p class="body" data-k="apP">بعد أربعتاشر سنة في تصحيح صور الأفراح والفاشون والبروداكت، اتعلمت إن الشغل الحقيقي مش فلتر. الشغل إن الصورة تبان طبيعية، والبشرة تفضل بشرة، واللون يفضل واحد في الألبوم كله من أول صورة لآخر صورة. بشتغل مع مصورين في مصر والسعودية وأمريكا، وبسلّم ملفات منظمة وجاهزة للطباعة.</p>
+        <a class="btn" href="https://wa.me/201002045017" data-wa data-k="apBtn">اطلب عرض سعر</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3 · story + collage + trio -->
+  <section class="sec story" id="story">
+    <div class="wrap">
+      <div class="collage rv">
+        <figure class="c1"><img src="images/wedding.jpg" alt=""><figcaption class="label" data-k="lb1">أفراح</figcaption></figure>
+        <figure class="c2"><img src="images/fashion.jpg" alt=""><figcaption class="label" data-k="lb2">فاشون</figcaption></figure>
+        <figure class="c3"><img src="images/product.jpg" alt=""><figcaption class="label" data-k="lb3">بروداكت</figcaption></figure>
+        <figure class="c4"><img src="images/detail.jpg" alt=""><figcaption class="label" data-k="lb4">تفاصيل</figcaption></figure>
+        <figure class="c5"><img src="images/colour.jpg" alt=""><figcaption class="label" data-k="lb5">لون</figcaption></figure>
+        <h2 class="display collage-title" data-k="stH">قصتك،<br>محكية بفن</h2>
+      </div>
+      <div class="rule rv"><span class="label" data-k="stRule">خدمات بتكمّل شغلك</span></div>
+      <div class="trio rv">
+        <div><span class="num">01</span><h3 class="display" data-k="t1">الأفراح</h3></div>
+        <div><span class="num">02</span><h3 class="display" data-k="t2">الفاشون</h3></div>
+        <div><span class="num">03</span><h3 class="display" data-k="t3">البروداكت</h3></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · testimonial band -->
+  <section class="band" id="band">
+    <img src="images/band.jpg" alt="">
+    <div class="band-in rv">
+      <blockquote data-k="q1">«[ رأي العميل هنا ]»</blockquote>
+      <p class="body" data-k="q2">[ مساحة لكلام العميل — سطرين أو تلاتة عن الشغل والتسليم ]</p>
+      <p class="sign" data-k="q3">~ [ اسم العميل ]</p>
+      <div class="arrows">
+        <svg viewBox="0 0 40 10" aria-hidden="true"><path d="M40 5H2M8 1 2 5l6 4" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+        <svg viewBox="0 0 40 10" aria-hidden="true"><path d="M0 5h38M32 1l6 4-6 4" fill="none" stroke="currentColor" stroke-width="1"/></svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · gallery -->
+  <section class="sec" id="gallery">
+    <div class="wrap">
+      <div class="gallery rv">
+        <img class="g-side" src="images/work-wedding.jpg" alt="">
+        <img class="g-mid" src="images/work-fashion.jpg" alt="">
+        <img class="g-side" src="images/work-product.jpg" alt="">
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 · about -->
+  <section class="sec" id="about">
+    <div class="wrap about rv">
+      <div class="about-img">
+        <img src="images/about.jpg" alt="">
+        <span class="sig">Mr.retouch</span>
+      </div>
+      <div class="about-side">
+        <span class="label" data-k="abLb">ريتوش وتصحيح ألوان<br>من مصر لكل مكان</span>
+        <h2 class="display" data-k="abH">من ملف الـ RAW<br>لحد آخر صورة<br>في الألبوم</h2>
+        <p class="body" data-k="abP">أنا محمد، ريتاشر ومحرر صور. أربعتاشر سنة بشتغل مع مصورين أفراح وفاشون وبروداكت في مصر والسعودية وأمريكا. بستلم الصور، أظبط اللون والإضاءة والتفاصيل، وأرجّعلك ملفات منظمة وجاهزة للتسليم في الميعاد اللي اتفقنا عليه.</p>
+        <a class="btn" href="https://wa.me/201002045017" data-wa data-k="abBtn">تعرف عليّ</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · feature row -->
+  <section class="sec feature" id="feature">
+    <div class="wrap">
+      <h2 class="display rv" data-k="ftH">لحظات ما بتتكررش،<br>وصور بتفضل</h2>
+      <div class="f3 rv">
+        <div>
+          <img src="images/feature-1.jpg" alt="">
+          <h3 class="display" data-k="f1">الأعمال</h3>
+          <span class="hair"></span>
+          <span class="label" data-k="f1s">شوف نماذج من الشغل</span>
+        </div>
+        <div>
+          <img src="images/feature-2.jpg" alt="">
+          <h3 class="display" data-k="f2">الخدمات</h3>
+          <span class="hair"></span>
+          <span class="label" data-k="f2s">إيه اللي بتستلمه</span>
+        </div>
+        <div>
+          <img src="images/feature-3.jpg" alt="">
+          <h3 class="display" data-k="f3">تواصل</h3>
+          <span class="hair"></span>
+          <span class="label" data-k="f3s">اطلب عرض سعر</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 · cta -->
+  <section class="cta" id="cta">
+    <img src="images/cta.jpg" alt="">
+    <div class="cta-in rv">
+      <figure class="cta-thumb" style="margin:0"><img src="images/feature-1.jpg" alt=""></figure>
+      <div>
+        <h2 class="display" data-k="ctaH">خلّي صورك تحكي قصتها،<br>في أي مكان بتتصور فيه.</h2>
+        <span class="label" data-k="ctaLb">ابعتلي عدد الصور ونوع الشغل، وأنا أرد عليك بعرض سعر.</span>
+        <a class="btn light" href="https://wa.me/201002045017" data-wa data-k="ctaBtn">كلّمني على واتساب</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 9 · footer -->
+<footer class="ft">
+  <div class="ft-in">
+    <div>
+      <p class="ft-word" data-k="ftWord">MR<br>RETOUCH</p>
+      <p class="ft-sub" data-k="ftSub">ريتوش وتصحيح ألوان</p>
+      <p class="ft-small" data-k="ftSmall">ريتاشر صور أفراح وفاشون وبروداكت · مصر</p>
+    </div>
+    <div class="ft-cols">
+      <div>
+        <h4 data-k="fc1">للعملاء</h4>
+        <a href="#story" data-k="fc1a">الخدمات</a>
+        <a href="#gallery" data-k="fc1b">الأعمال</a>
+        <a href="#cta" data-k="fc1c">اطلب عرض سعر</a>
+      </div>
+      <div>
+        <h4 data-k="fc2">تعرف عليّ</h4>
+        <a href="#about" data-k="fc2a">نبذة</a>
+        <a href="#cta" data-k="fc2b">تواصل</a>
+      </div>
+      <div>
+        <h4 data-k="fc3">تابعني</h4>
+        <a href="https://instagram.com/mrretouchstudio" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://wa.me/201002045017" data-wa>WhatsApp</a>
+        <div class="socials">
+          <a href="https://instagram.com/mrretouchstudio" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.8.3 2.2.4.6.2 1 .5 1.4.9.4.4.7.8.9 1.4.2.4.4 1 .4 2.2.1 1.3.1 1.7.1 4.9s0 3.6-.1 4.9c-.1 1.2-.3 1.8-.4 2.2-.2.6-.5 1-.9 1.4-.4.4-.8.7-1.4.9-.4.2-1 .4-2.2.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.8-.3-2.2-.4-.6-.2-1-.5-1.4-.9-.4-.4-.7-.8-.9-1.4-.2-.4-.4-1-.4-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.9c.1-1.2.3-1.8.4-2.2.2-.6.5-1 .9-1.4.4-.4.8-.7 1.4-.9.4-.2 1-.4 2.2-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 5.4a4.4 4.4 0 1 1 0 8.8 4.4 4.4 0 0 1 0-8.8Zm0 1.8a2.6 2.6 0 1 0 0 5.2 2.6 2.6 0 0 0 0-5.2Zm6.3-2a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0Z"/></svg></a>
+          <a href="https://wa.me/201002045017" data-wa aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a9.9 9.9 0 0 0-8.5 15L2 22l5.2-1.4A9.9 9.9 0 1 0 12 2Zm0 1.8a8.1 8.1 0 0 1 0 16.2 8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.1 8.1 0 0 1 12 3.8Zm-3 4c-.2 0-.5.1-.7.3-.3.3-.8.8-.8 1.8s.8 2 1 2.1c.1.2 1.6 2.5 3.9 3.4 1.9.8 2.3.6 2.7.6.4 0 1.3-.5 1.5-1.1.2-.5.2-1 .1-1.1-.1-.1-.2-.2-.4-.3l-1.6-.8c-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.2-2.8c-.1-.2 0-.4.1-.5l.5-.6c.1-.2.1-.3 0-.5l-.7-1.6c-.1-.2-.2-.2-.3-.2h-.4Z"/></svg></a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="ft-bar" data-k="bar">© Mr.retouch 2026 · كل الحقوق محفوظة</div>
+</footer>
+
+<script>
+(function(){
+  var T = {
+    ar: {},
+    en: {
+      mHome:'Home', mServices:'Services', mWork:'Work', mAbout:'About', mContact:'Contact',
+      heroKick:'Retouching and colour for wedding, fashion and product photography<br>Based in Egypt, working everywhere',
+      apH:'Colour that holds.<br>Detail that stays.',
+      apP:'Fourteen years of wedding, fashion and product retouching taught me the work is not a filter. It is keeping skin skin, colour consistent from the first frame of the album to the last, and files clean enough to print. I work with photographers in Egypt, Saudi Arabia and the US.',
+      apBtn:'Ask for a quote',
+      lb1:'Weddings', lb2:'Fashion', lb3:'Product', lb4:'Detail', lb5:'Colour',
+      stH:'Your story,<br>artfully told',
+      stRule:'Services that carry the work',
+      t1:'Weddings', t2:'Fashion', t3:'Product',
+      q1:'&ldquo;[ client words here ]&rdquo;',
+      q2:'[ room for a client&rsquo;s own words, two or three lines about the work and the delivery ]',
+      q3:'~ [ client name ]',
+      abLb:'Retouching and colour<br>based in Egypt, working everywhere',
+      abH:'From the RAW file<br>to the last frame<br>in the album',
+      abP:'I am Mohamed, a retoucher and photo editor. For fourteen years I have worked with wedding, fashion and product photographers in Egypt, Saudi Arabia and the US. You send the files, I fix colour, light and detail, and you get organised, delivery-ready files back on the date we agreed.',
+      abBtn:'Get to know me',
+      ftH:'Timeless moments,<br>boundless destinations',
+      f1:'Portfolio', f1s:'Browse the work',
+      f2:'Services', f2s:'What you get back',
+      f3:'Contact', f3s:'Ask for a quote',
+      ctaH:'Let&rsquo;s make your images tell their story,<br>wherever they were shot.',
+      ctaLb:'Send me the frame count and the kind of work, and I will come back with a quote.',
+      ctaBtn:'Message me on WhatsApp',
+      ftWord:'MR<br>RETOUCH', ftSub:'Retouching &amp; colour', ftSmall:'Wedding, fashion and product retoucher · Egypt',
+      fc1:'For clients', fc1a:'Services', fc1b:'Work', fc1c:'Ask for a quote',
+      fc2:'About', fc2a:'Profile', fc2b:'Contact',
+      fc3:'Follow', bar:'&copy; Mr.retouch 2026 · All rights reserved'
+    }
+  };
+  var WA = {
+    ar:'مرحبًا، شفت الموقع وحابب أعرف تفاصيل الشغل والأسعار.',
+    en:'Hi, I saw the site and I would like to know more about your work and rates.'
+  };
+  var nodes = document.querySelectorAll('[data-k]');
+  var arText = {};
+  nodes.forEach(function(n){ arText[n.getAttribute('data-k')] = n.innerHTML; });
+  T.ar = arText;
+
+  function apply(lang){
+    document.documentElement.lang = lang;
+    document.documentElement.dir = (lang === 'ar') ? 'rtl' : 'ltr';
+    var dict = T[lang] || T.ar;
+    nodes.forEach(function(n){
+      var k = n.getAttribute('data-k');
+      if (dict[k] != null) n.innerHTML = dict[k];
+    });
+    var lb = document.getElementById('langBtn');
+    lb.textContent = (lang === 'ar') ? 'EN' : 'عربي';
+    document.querySelectorAll('a[data-wa]').forEach(function(a){
+      a.href = 'https://wa.me/201002045017?text=' + encodeURIComponent(WA[lang] || WA.ar);
+      a.target = '_blank'; a.rel = 'noopener';
+    });
+    try { localStorage.setItem('mr_lang', lang); } catch(e){}
+  }
+
+  var saved = null;
+  try { saved = localStorage.getItem('mr_lang'); } catch(e){}
+  var param = new URLSearchParams(location.search).get('lang');
+  var start = param || saved || 'ar';
+  apply(start);
+  document.getElementById('langBtn').addEventListener('click', function(){
+    apply(document.documentElement.lang === 'ar' ? 'en' : 'ar');
+  });
+
+  // menu
+  var body = document.body;
+  document.getElementById('menuBtn').addEventListener('click', function(){
+    var open = body.classList.toggle('nav-open');
+    this.setAttribute('aria-expanded', open ? 'true' : 'false');
+    body.style.overflow = open ? 'hidden' : '';
+  });
+  document.querySelectorAll('#menu a').forEach(function(a){
+    a.addEventListener('click', function(){ body.classList.remove('nav-open'); body.style.overflow=''; });
+  });
+
+  // header border on scroll
+  var hdr = document.getElementById('hdr');
+  addEventListener('scroll', function(){
+    hdr.classList.toggle('scrolled', scrollY > 40);
+  }, {passive:true});
+
+  // reveal
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, {rootMargin:'0px 0px -8% 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
